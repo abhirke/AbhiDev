@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EngiCalc — Engineering Tools & Calculators</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h1>⚙️ EngiCalc</h1>
+      <p>Engineering Tools</p>
+    </div>
+    <nav>
+      <button class="nav-btn active" data-tool="unit-converter">Unit Converter</button>
+      <button class="nav-btn" data-tool="beam-calc">Beam Calculator</button>
+      <button class="nav-btn" data-tool="ohms-law">Ohm's Law</button>
+      <button class="nav-btn" data-tool="fluid-flow">Fluid Flow</button>
+      <button class="nav-btn" data-tool="stress-strain">Stress & Strain</button>
+      <button class="nav-btn" data-tool="heat-transfer">Heat Transfer</button>
+      <button class="nav-btn" data-tool="gear-calc">Gear Calculator</button>
+      <button class="nav-btn" data-tool="moment-inertia">Moment of Inertia</button>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <h2 id="toolTitle">Unit Converter</h2>
+    </header>
+
+    <div class="content" id="content">
+      <!-- Tool panels injected by JS -->
+    </div>
+
+    <footer class="footer">
+      <p>EngiCalc &mdash; Built for Engineers</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
